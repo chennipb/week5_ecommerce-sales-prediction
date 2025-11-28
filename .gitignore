@@ -1,0 +1,69 @@
+# =========================================
+# Python
+# =========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+*.log
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter (even if not used)
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# =========================================
+# Project-specific
+# =========================================
+
+# Data files (raw/processed)
+data/raw/*
+data/processed/*
+# but keep the folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Large models
+models/*
+!models/.gitkeep
+
+# Figures (optional to track)
+figures/*
+!figures/.gitkeep
+
+# Cache directories (sklearn, joblib, huggingface, etc.)
+.cache/
+*.cache/
+
+# Temp files
+temp/
+tmp/
+*.tmp
+
+# Exports / generated PPTs / intermediate files
+exports/
+*.pptx
+*.csv
+*.xlsx
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE files
+.idea/
